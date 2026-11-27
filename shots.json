@@ -1,0 +1,6 @@
+[
+  { "file": "1-home.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-budget.jpg", "path": "#/budget", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-planner.jpg", "path": "#/planner", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-home-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]

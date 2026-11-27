@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hartono Household Budget">
+  <rect width="64" height="64" rx="14" fill="#1f6b4a"/>
+  <path d="M18 46V18h6v10h16V18h6v28h-6V34H24v12z" fill="#fffdf6"/>
+  <rect x="18" y="49" width="28" height="4" rx="2" fill="#e0a93f"/>
+</svg>
